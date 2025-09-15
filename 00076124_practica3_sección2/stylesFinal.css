@@ -1,0 +1,62 @@
+:root {
+    --blue: #1e90ff;
+    --white: #ffffff;
+    --pink: #E12AFB;
+    background-color: rgb(152, 245, 245);
+}
+
+.my-element {
+    height: 100 px;
+    background-color: var(--pink);
+    color: var(--white);
+}
+.shopping-cart {
+    background-color:  rgb(16, 151, 168);
+    border: 2 px solid var(--blue);
+    padding: 20px;
+    max-width: 400px;
+    margin: 50px auto;
+    border-radius: 20px;
+    font-family: sans-serif;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    animation: SlideIn 3s ease-in-out;
+
+}
+
+.shopping-cart li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.my-element-animate {
+    width: 30%;
+    height: 50px;
+    background-color: var(--blue);
+    ;
+    animation: SlideIn 3s ease-in-out;
+}
+
+@keyframes SlideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.btn-pay {
+    color: brown;
+    cursor: pointer; 
+    transition: transform 0.3s ease;
+}
+
+.btn-pay:hover {
+    transform: scale(1.05); 
+    background-color: blue;
+    color: violet;
+}
